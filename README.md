@@ -33,7 +33,7 @@ I design, build, and test systems that combine sensors, actuators, and software.
 <a href="https://ace-alch.github.io/work/automated-sorting-conveyor/"><img src="https://raw.githubusercontent.com/Ace-Alch/Ace-Alch.github.io/main/banners/automated-sorting-conveyor.webp" alt="Automated Sorting Conveyor" width="100%"></a>
 <h3>Automated Sorting Conveyor</h3>
 <p>Explore how sensor placement and belt speed affect the sorting sequence.</p>
-<p><a href="https://ace-alch.github.io/apps/project-demo/index.html?project=automated-sorting-conveyor&v=2">Open demo</a> · <a href="https://github.com/Ace-Alch/automated-sorting-conveyor">Repository</a></p>
+<p><a href="https://ace-alch.github.io/apps/conveyor/">Open demo</a> · <a href="https://github.com/Ace-Alch/automated-sorting-conveyor">Repository</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ace-alch.github.io/work/GPU-Accelerated-Satellite-Sim/"><img src="https://raw.githubusercontent.com/Ace-Alch/Ace-Alch.github.io/main/banners/GPU-Accelerated-Satellite-Sim.webp" alt="GPU-Accelerated Satellite Simulation" width="100%"></a>
