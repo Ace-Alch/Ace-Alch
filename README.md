@@ -89,11 +89,9 @@ I build and test systems that connect **hardware, control and software**. My wor
 
 | Project | Focus |
 | :-- | :-- |
-| [PID Stepper Motor](https://github.com/Ace-Alch/PID_StepperMotor) | Arduino control with live gain adjustment |
 | [DJI Mavic Simulation](https://github.com/Ace-Alch/dji-mavic-sim) | Quadcopter dynamics and PID flight control |
 | [MEMS Force Sensor](https://github.com/Ace-Alch/mems-force-sensor) | Sensor design and multiphysics simulation |
 | [Automated Sorting Conveyor](https://github.com/Ace-Alch/automated-sorting-conveyor) | Mechanics, sensing and embedded control |
-| [Adjustable Conveyor Fixture](https://github.com/Ace-Alch/adjustable-conveyor-fixture) | Fixture design and sorting timing |
 | [Sounder](https://github.com/Ace-Alch/Sounder) | ATmega328P signal generation |
 | [LED Matrix Game](https://github.com/Ace-Alch/LED-Matrix-Game) | Bare-metal C and ARM assembly on PYNQ-Z1 |
 | [Shiftfolio](https://shiftfolio.vercel.app/) | Bilingual schedule app, in development |
